@@ -1,0 +1,16 @@
+com\campus\book\enums\UserStatus.class
+com\campus\book\common\Result.class
+com\campus\book\repository\UserRepository.class
+com\campus\book\security\JwtAuthenticationFilter.class
+com\campus\book\security\CustomUserDetailsService.class
+com\campus\book\controller\AuthController.class
+com\campus\book\dto\RegisterRequest.class
+com\campus\book\utils\JwtUtil.class
+com\campus\book\service\AuthService.class
+com\campus\book\enums\UserRole.class
+com\campus\book\config\SecurityConfig.class
+com\campus\book\CampusBookPlatformApplication.class
+com\campus\book\dto\UserInfoResponse.class
+com\campus\book\handler\GlobalExceptionHandler.class
+com\campus\book\entity\User.class
+com\campus\book\dto\LoginRequest.class
